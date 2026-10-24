@@ -1,15 +1,15 @@
-let arr=[3,4,5]
-// find 2nd max
-let firstMax=arr[0];
-let secoundMax=arr[0]
+let arr = [7, 7, 4, 5, 5, 2];
 
-for(let i=0;i<arr.length;i++){
-    if(firstMax<arr[i]){
-      secoundMax=firstMax  
-      firstMax=arr[i]
+let firstMax = -Infinity;
+let secondMax = -Infinity;
+
+for (let i = 0; i < arr.length; i++) {
+    if (arr[i] > firstMax) {
+        secondMax = firstMax;
+        firstMax = arr[i];
+    } else if (arr[i] < firstMax && arr[i] > secondMax) {
+        secondMax = arr[i];
     }
 }
 
-console.log(firstMax);
-console.log(secoundMax);
-
+console.log(secondMax); // 5

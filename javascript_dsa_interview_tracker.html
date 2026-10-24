@@ -173,7 +173,7 @@
 <script>
 const questions = [
   // Arrays & Strings
-  ["Find the second largest element in an array", "Arrays & Strings", "Easy", "second-largest-element"],
+  ["Find the second largest element in an array", "Arrays & Strings", "Easy", "third-maximum-number"],
   ["Remove duplicates from an array without using Set", "Arrays & Strings", "Easy", "remove-duplicates-from-sorted-array"],
   ["Find duplicate elements in an array", "Arrays & Strings", "Easy", "find-all-duplicates-in-an-array"],
   ["Find the missing number from 1 to N", "Arrays & Strings", "Easy", "missing-number"],
@@ -186,22 +186,22 @@ const questions = [
   ["Two Sum", "Arrays & Strings", "Easy", "two-sum"],
   ["Three Sum", "Arrays & Strings", "Medium", "3sum"],
   ["Find the first non-repeating character", "Arrays & Strings", "Easy", "first-unique-character-in-a-string"],
-  ["Find the first repeating character", "Arrays & Strings", "Easy", ""],
+  ["Find the first repeating character", "Arrays & Strings", "Easy", "first-letter-to-appear-twice"],
   ["Check whether two strings are anagrams", "Arrays & Strings", "Easy", "valid-anagram"],
   ["Check whether a string is a palindrome", "Arrays & Strings", "Easy", "valid-palindrome"],
   ["Reverse a string without using reverse()", "Arrays & Strings", "Easy", "reverse-string"],
-  ["Reverse words in a sentence", "Arrays & Strings", "Medium", "reverse-words-in-a-string-iii"],
+  ["Reverse words in a sentence", "Arrays & Strings", "Medium", "reverse-words-in-a-string"],
   ["Find the longest word in a sentence", "Arrays & Strings", "Easy", ""],
   ["Longest substring without repeating characters", "Arrays & Strings", "Medium", "longest-substring-without-repeating-characters"],
 
   // HashMap / Objects
-  ["Count frequency of elements in an array", "HashMap / Objects", "Easy", ""],
-  ["Find the most frequent element", "HashMap / Objects", "Easy", ""],
+  ["Count frequency of elements in an array", "HashMap / Objects", "Easy", "top-k-frequent-elements"],
+  ["Find the most frequent element", "HashMap / Objects", "Easy", "majority-element"],
   ["Group anagrams", "HashMap / Objects", "Medium", "group-anagrams"],
-  ["Find elements occurring more than once", "HashMap / Objects", "Easy", "contains-duplicate"],
-  ["Find the character with maximum frequency", "HashMap / Objects", "Easy", ""],
+  ["Find elements occurring more than once", "HashMap / Objects", "Easy", "find-all-duplicates-in-an-array"],
+  ["Find the character with maximum frequency", "HashMap / Objects", "Easy", "sort-characters-by-frequency"],
   ["Convert an array into an object based on a property", "HashMap / Objects", "Easy", ""],
-  ["Group objects based on a property", "HashMap / Objects", "Medium", ""],
+  ["Group objects based on a property", "HashMap / Objects", "Medium", "group-by"],
 
   // Two Pointer / Sliding Window
   ["Find pair with a given difference", "Two Pointer / Sliding Window", "Easy", "k-diff-pairs-in-an-array"],
@@ -213,7 +213,7 @@ const questions = [
 
   // Stack & Queue
   ["Implement a stack using an array", "Stack & Queue", "Easy", ""],
-  ["Implement a queue using an array", "Stack & Queue", "Easy", ""],
+  ["Implement a queue using an array", "Stack & Queue", "Easy", "design-circular-queue"],
   ["Check balanced parentheses", "Stack & Queue", "Easy", "valid-parentheses"],
   ["Implement stack using queues", "Stack & Queue", "Easy", "implement-stack-using-queues"],
   ["Implement queue using stacks", "Stack & Queue", "Easy", "implement-queue-using-stacks"],
@@ -236,7 +236,7 @@ const questions = [
   // Recursion
   ["Factorial using recursion", "Recursion", "Easy", ""],
   ["Fibonacci using recursion", "Recursion", "Easy", "fibonacci-number"],
-  ["Reverse a string using recursion", "Recursion", "Easy", ""],
+  ["Reverse a string using recursion", "Recursion", "Easy", "reverse-string"],
   ["Flatten a nested array", "Recursion", "Medium", "flatten-deeply-nested-array"],
   ["Generate all permutations of a string", "Recursion", "Medium", "permutations"],
   ["Generate all subsets of an array", "Recursion", "Medium", "subsets"],
@@ -248,11 +248,11 @@ const questions = [
   ["Find position to insert an element", "Sorting & Searching", "Easy", "search-insert-position"],
   ["Find peak element", "Sorting & Searching", "Medium", "find-peak-element"],
   ["Search in a rotated sorted array", "Sorting & Searching", "Medium", "search-in-rotated-sorted-array"],
-  ["Implement Bubble Sort", "Sorting & Searching", "Easy", ""],
-  ["Implement Selection Sort", "Sorting & Searching", "Easy", ""],
-  ["Implement Insertion Sort", "Sorting & Searching", "Easy", ""],
-  ["Explain / implement Merge Sort", "Sorting & Searching", "Medium", ""],
-  ["Explain / implement Quick Sort", "Sorting & Searching", "Medium", ""],
+  ["Implement Bubble Sort", "Sorting & Searching", "Easy", "sort-an-array"],
+  ["Implement Selection Sort", "Sorting & Searching", "Easy", "sort-an-array"],
+  ["Implement Insertion Sort", "Sorting & Searching", "Easy", "sort-an-array"],
+  ["Explain / implement Merge Sort", "Sorting & Searching", "Medium", "sort-an-array"],
+  ["Explain / implement Quick Sort", "Sorting & Searching", "Medium", "sort-an-array"],
 
   // Trees
   ["Binary tree: Inorder traversal", "Trees", "Easy", "binary-tree-inorder-traversal"],
@@ -270,19 +270,19 @@ const questions = [
   ["Validate a Binary Search Tree", "Trees", "Medium", "validate-binary-search-tree"],
 
   // JavaScript Specific
-  ["Implement Array.prototype.map()", "JavaScript Specific", "Medium", ""],
-  ["Implement Array.prototype.filter()", "JavaScript Specific", "Medium", ""],
-  ["Implement Array.prototype.reduce()", "JavaScript Specific", "Medium", ""],
-  ["Implement Array.prototype.forEach()", "JavaScript Specific", "Easy", ""],
-  ["Implement Promise.all()", "JavaScript Specific", "Medium", ""],
+  ["Implement Array.prototype.map()", "JavaScript Specific", "Medium", "apply-transform-over-each-element-in-array"],
+  ["Implement Array.prototype.filter()", "JavaScript Specific", "Medium", "filter-elements-from-array"],
+  ["Implement Array.prototype.reduce()", "JavaScript Specific", "Medium", "array-reduce-transformation"],
+  ["Implement Array.prototype.forEach()", "JavaScript Specific", "Easy", "array-prototype-foreach"],
+  ["Implement Promise.all()", "JavaScript Specific", "Medium", "execute-asynchronous-functions-in-parallel"],
   ["Implement Promise.race()", "JavaScript Specific", "Medium", ""],
-  ["Implement debounce", "JavaScript Specific", "Medium", ""],
-  ["Implement throttle", "JavaScript Specific", "Medium", ""],
-  ["Implement memoization", "JavaScript Specific", "Medium", ""],
+  ["Implement debounce", "JavaScript Specific", "Medium", "debounce"],
+  ["Implement throttle", "JavaScript Specific", "Medium", "throttle"],
+  ["Implement memoization", "JavaScript Specific", "Medium", "memoize"],
   ["Implement deep clone", "JavaScript Specific", "Medium", ""],
-  ["Flatten an array", "JavaScript Specific", "Easy", ""],
+  ["Flatten an array", "JavaScript Specific", "Easy", "flatten-deeply-nested-array"],
   ["Implement an LRU Cache", "JavaScript Specific", "Medium", "lru-cache"],
-  ["Implement a custom EventEmitter", "JavaScript Specific", "Medium", ""],
+  ["Implement a custom EventEmitter", "JavaScript Specific", "Medium", "event-emitter"],
   ["Group / transform large datasets efficiently", "JavaScript Specific", "Medium", ""]
 ];
 
@@ -303,8 +303,10 @@ topics.forEach(topic => {
   topicFilter.appendChild(option);
 });
 
-function leetcodeUrl(slug) {
-  return slug ? `https://leetcode.com/problems/${slug}/` : `https://leetcode.com/problemset/`;
+function leetcodeUrl(slug, title) {
+  return slug
+    ? `https://leetcode.com/problems/${slug}/`
+    : `https://leetcode.com/problemset/?search=${encodeURIComponent(title)}`;
 }
 
 function save() {
@@ -371,7 +373,7 @@ function render() {
                 <div class="topic">${item[1]}</div>
               </td>
               <td><span class="difficulty ${item[2]}">${item[2]}</span></td>
-              <td><a class="leetcode" href="${leetcodeUrl(item[3])}" target="_blank" rel="noopener noreferrer">Open ↗</a></td>
+              <td><a class="leetcode" href="${leetcodeUrl(item[3], item[0])}" target="_blank" rel="noopener noreferrer"${item[3] ? "" : ' title="No direct LeetCode problem — searches LeetCode instead"'}>${item[3] ? "Open ↗" : "Search ↗"}</a></td>
             </tr>
           `).join("")}
         </tbody>
