@@ -1,31 +1,28 @@
-let arr = [7, 7, 4, 5, 5, 2];
-let newArr = []
-// for (let i = 0; i < arr.length; i++) {
-//     let count = 0
-//     for (let j = 0; j < arr.length; j++) {
-//         if (arr[i] === arr[j]) {
-//             count++;
-//         }
-//         console.log(count)
-//     }
-//     if (count > 1) {
-//         newArr.push(arr[i])
-//     }
-// }
+let arr = [1, 2, 2, 2, 3, 4,4, 5];
 
-// const set = new Set(newArr)
+let  newArr=[];
 
-// another way using includes
-
-// for (let i = 0; i < arr.length - 1; i++) {
-//     for (let j = i + 1; j < arr.length; j++) {
-//         if (arr[i] === arr[j]) {
-//             if (!newArr.includes(arr[i])) {
-//                 newArr.push(arr[i])
-//             }
-//             break;
-//         }
-//     }
-// }
+for(let i=0;i<arr.length;i++){
+    let isDuplicate=false;
+    for(let j=i+1;j<arr.length;j++){
+        if(arr[i]===arr[j]){
+           isDuplicate=true;
+           break;
+        }
+    }
+    if(isDuplicate){
+        let isRepated=false;
+        for(let k=0;k<newArr.length;k++){
+           if(newArr[k]===arr[i]){
+            isRepated=true;
+            break;
+           }
+        }
+        if(!isRepated){
+          newArr.push(arr[i])
+        }
+       
+    }
+}
 
 console.log(newArr)
